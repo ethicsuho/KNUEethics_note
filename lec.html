@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>윤리학개론 - 수업 노트</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ───────── header : 사이트 이름 + 메뉴 (두 페이지 동일) ───────── -->
+  <header>
+    <a class="logo" href="index.html">📚 수업 노트</a>
+    <button id="hamburger">☰</button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">홈</a></li>
+        <li><a href="index.html#subjects">분야별 과목</a></li>
+        <li><a class="on" href="lec.html">윤리학개론</a></li>
+        <li><a href="lec.html#notes">수업내용</a></li>
+        <li><button id="darkBtn">🌙 다크모드</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 페이지 제목 + 분류 꼬리표 -->
+    <div class="page-title">
+      <h1>윤리학개론<span class="chip">교과내용</span></h1>
+      <p>2025학년도 1학기 · 3학점 · 류지한 교수</p>
+    </div>
+
+    <!-- 강의계획서 : 2025학년도 1학기 강의계획서 반영 -->
+    <section id="plan">
+      <h2 class="blue">강의계획서</h2>
+
+      <!-- 강좌 개요 (정의 목록 dl) -->
+      <div class="card info">
+        <dl>
+          <dt>목적</dt>
+          <dd>윤리학의 학문적 성격과 주요 개념, 윤리의 상대성과 보편성, 이기주의·계약론·자연법·공리주의·칸트 윤리 등을 배우고, 윤리 현상을 윤리 이론에 기초하여 분석·평가하는 역량을 기릅니다.</dd>
+
+          <dt>수업 방법</dt>
+          <dd>강의, 토론·발표 / <strong>플립러닝</strong> : 동영상 강의를 미리 시청한 뒤, 대면 수업에서 질의응답과 심층 토론을 진행합니다.</dd>
+
+          <dt>과제</dt>
+          <dd>포이만·피저, 『윤리학: 옳고 그름의 발견』 1~8장 요약 정리 및 서평 보고서 (15주차 제출)</dd>
+
+          <dt>주교재</dt>
+          <dd>루이스 포이만·제임스 피저 지음, 류지한 외 옮김, 『윤리학: 옳고 그름의 발견』, 울력, 2019.</dd>
+        </dl>
+      </div>
+
+      <!-- 평가 비율 -->
+      <h3 class="sub">평가 방법 (%)</h3>
+      <div class="card">
+        <table>
+          <tr>
+            <th>출석</th>
+            <th>중간고사</th>
+            <th>과제</th>
+            <th>기말고사</th>
+            <th>기타</th>
+            <th>계</th>
+          </tr>
+          <tr>
+            <td>15</td>
+            <td>30</td>
+            <td>15</td>
+            <td>30</td>
+            <td>10</td>
+            <td><strong>100</strong></td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- 주차별 수업 계획 -->
+      <h3 class="sub">주차별 수업 계획</h3>
+      <div class="card">
+        <table class="weeks">
+          <tr>
+            <th>주차</th>
+            <th>수업 내용</th>
+          </tr>
+          <tr>
+            <td>1주차</td>
+            <td class="left">
+              <ul>
+                <li>강의 개요 및 방법 소개</li>
+                <li>인간의 본성과 윤리</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td>2주차</td>
+            <td class="left">
+              <ul>
+                <li>윤리와 도덕의 어원</li>
+                <li>ethic, moral의 어원</li>
+                <li>윤리의 기능</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td>3주차</td>
+            <td class="left">
+              <ul>
+                <li>윤리학의 정의</li>
+                <li>윤리학의 제 분야: 기술윤리학, 규범윤리학(이론규범윤리학, 응용규범윤리학), 메타윤리학</li>
+                <li>포이만·피저, 『윤리학』 1장 발표 및 관련 주제 토론</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td>4주차</td>
+            <td class="left">
+              <ul>
+                <li>윤리적 절대주의의 특징, 의의, 한계</li>
+                <li>윤리 규범의 다양성과 상대성, 윤리적 상대주의의 도전</li>
+                <li>윤리적 상대주의의 종류</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td>5주차</td>
+            <td class="left">
+              <ul>
+                <li>규범윤리적 상대주의의 특징, 의의, 한계</li>
+                <li>윤리적 보편주의의 특징, 의의</li>
+                <li>포이만·피저, 『윤리학』 2장 발표 및 관련 주제 토론</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td>6주차</td>
+            <td class="left">
+              <ul>
+                <li>포이만·피저, 『윤리학』 1장 발표</li>
+                <li>규범윤리이론의 다섯 가지 근본 물음</li>
+                <li>규범윤리이론의 분류</li>
+              </ul>
+            </td>
+          </tr>
+          <tr class="exam">
+            <td>7주차</td>
+            <td class="left">
+              <ul>
+                <li>중간고사</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td>8주차</td>
+            <td class="left">
+              <ul>
+                <li>두 종류의 이기주의 이론, 심리적 이기주의 지지 논증과 한계</li>
+                <li>윤리적 이기주의의 특징과 지지 논증과 한계</li>
+                <li>포이만·피저, 『윤리학』 5, 6장 발표 및 관련 주제 토론</li>
+              </ul>
+            </td>
+          </tr>
+          <tr class="exam">
+            <td>9주차</td>
+            <td class="left">
+              <ul>
+                <li>교외 교육</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td>10주차</td>
+            <td class="left">
+              <ul>
+                <li>자연법 윤리 이론의 특징과 의의</li>
+                <li>이중결과의 원리</li>
+                <li>포이만·피저, 『윤리학』 3, 4장 발표 및 관련 주제 토론</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td>11주차</td>
+            <td class="left">
+              <ul>
+                <li>공리주의의 가족 유사적 특징</li>
+                <li>벤담과 밀의 고전적 공리주의</li>
+                <li>소극적 공리주의</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td>12주차</td>
+            <td class="left">
+              <ul>
+                <li>행위공리주의, 규칙공리주의, 두 수준 공리주의</li>
+                <li>공리주의의 의의와 한계</li>
+                <li>포이만·피저, 『윤리학』 7장 발표 및 관련 주제 토론</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td>13주차</td>
+            <td class="left">
+              <ul>
+                <li>칸트 윤리학의 배경: 뉴턴, 흄, 루소, 경건파 신교</li>
+                <li>칸트 윤리학의 방법</li>
+                <li>선의지, 의무</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td>14주차</td>
+            <td class="left">
+              <ul>
+                <li>정언명령과 그 형식들</li>
+                <li>칸트 윤리학의 의의와 한계</li>
+                <li>포이만·피저, 『윤리학』 8장 발표 및 관련 주제 토론</li>
+              </ul>
+            </td>
+          </tr>
+          <tr class="exam">
+            <td>15주차</td>
+            <td class="left">
+              <ul>
+                <li>기말고사</li>
+                <li>보고서 제출</li>
+              </ul>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <p class="tip">※ 출처 : 2025학년도 1학기 윤리학개론 강의계획서</p>
+    </section>
+
+    <!-- 수업내용 : 차시별 수업 자료 정리, 줄을 누르면 그 줄만 색이 바뀜 -->
+    <section id="notes">
+      <h2 class="blue">수업내용</h2>
+      <div class="card">
+        <table>
+          <tr>
+            <th>차시</th>
+            <th>수업내용</th>
+          </tr>
+          <tr class="lec-row">
+            <td>1·2차시</td>
+            <td class="left">
+              <ul>
+                <li>인간의 본질: 윤리적 존재로서의 인간</li>
+                <li>인간의 생물학적 특징</li>
+              </ul>
+            </td>
+          </tr>
+          <tr class="lec-row">
+            <td>3차시</td>
+            <td class="left">
+              <ul>
+                <li>인간의 본질에 대한 다양한 규정</li>
+                <li>도덕의 필요성</li>
+                <li>윤리적 행위 능력의 진화</li>
+              </ul>
+            </td>
+          </tr>
+          <tr class="lec-row">
+            <td>4차시<br><span class="date">3.25</span></td>
+            <td class="left">
+              <ul>
+                <li>도덕·윤리의 어원, 개념, 기능</li>
+                <li>윤리학이란?</li>
+              </ul>
+            </td>
+          </tr>
+          <tr class="lec-row">
+            <td>5차시<br><span class="date">4.1</span></td>
+            <td class="left">
+              <ul>
+                <li>흄의 법칙(흄의 단두대)</li>
+                <li>윤리적 절대주의</li>
+                <li>윤리적 상대주의</li>
+              </ul>
+            </td>
+          </tr>
+          <tr class="lec-row">
+            <td>6차시<br><span class="date">4.8</span></td>
+            <td class="left">
+              <ul>
+                <li>윤리적 보편주의(객관주의)</li>
+                <li>절대주의 · 상대주의 · 보편주의 비교</li>
+                <li>판단의 유형, 윤리 이론의 분류</li>
+              </ul>
+            </td>
+          </tr>
+          <tr class="lec-row">
+            <td>7차시<br><span class="date">4.15</span></td>
+            <td class="left">
+              <ul>
+                <li>심리적 이기주의 논증과 비판</li>
+                <li>윤리적 이기주의의 특징과 지지 논증</li>
+              </ul>
+            </td>
+          </tr>
+          <tr class="lec-row">
+            <td>10차시<br><span class="date">5.13</span></td>
+            <td class="left">
+              <ul>
+                <li>윤리적 이기주의 비판과 의의</li>
+                <li>자연법 윤리 이론과 그 평가</li>
+              </ul>
+            </td>
+          </tr>
+          <tr class="lec-row">
+            <td>11차시<br><span class="date">5.20</span></td>
+            <td class="left">
+              <ul>
+                <li>공리주의의 특징(가족 유사성)</li>
+                <li>벤담과 밀의 쾌락 공리주의</li>
+                <li>소극적 공리주의</li>
+              </ul>
+            </td>
+          </tr>
+          <tr class="lec-row">
+            <td>12차시<br><span class="date">5.27</span></td>
+            <td class="left">
+              <ul>
+                <li>선호 공리주의</li>
+                <li>규칙 공리주의, 두 수준 공리주의</li>
+                <li>공리주의에 대한 비판과 의의</li>
+              </ul>
+            </td>
+          </tr>
+          <tr class="lec-row">
+            <td>13차시<br><span class="date">6.3</span></td>
+            <td class="left">
+              <ul>
+                <li>칸트 윤리학의 배경</li>
+                <li>선의지, 의무, 법칙과 준칙</li>
+                <li>정언명령</li>
+              </ul>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <p class="tip">※ 줄을 누르면 그 줄만 초록색으로 표시됩니다.</p>
+    </section>
+  </main>
+
+  <!-- ───────── footer : 사이트 주소 + 깃허브 저장소 주소 ───────── -->
+  <footer>
+    <b>사이트</b> : <a href="https://계정.github.io/저장소이름/" target="_blank">https://계정.github.io/저장소이름/</a><br>
+    <b>GitHub 저장소</b> : <a href="https://github.com/계정/저장소이름" target="_blank">https://github.com/계정/저장소이름</a><br>
+    &copy; 2026 이수호
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

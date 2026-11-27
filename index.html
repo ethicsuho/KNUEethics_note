@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>수업 노트 - 홈</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ───────── header : 사이트 이름 + 메뉴 (두 페이지 동일) ───────── -->
+  <header>
+    <a class="logo" href="index.html">📚 수업 노트</a>
+    <button id="hamburger">☰</button>
+    <nav>
+      <ul class="menu">
+        <li><a class="on" href="index.html">홈</a></li>
+        <li><a href="index.html#subjects">분야별 과목</a></li>
+        <li><a href="lec.html">윤리학개론</a></li>
+        <li><a href="lec.html#notes">수업내용</a></li>
+        <li><button id="darkBtn">🌙 다크모드</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 페이지 제목 -->
+    <div class="page-title">
+      <h1>수업 내용 정리</h1>
+      <p>윤리교육과 전공 수업을 한곳에 모았습니다.</p>
+    </div>
+
+    <!-- 교육과정 사진 -->
+    <section id="curriculum">
+      <h2>교육과정</h2>
+      <div class="card">
+        <img class="photo" src="images/curriculum.jpg" alt="윤리교육과 전공 교육과정 표">
+      </div>
+      <p class="tip">※ 출처 : 한국교원대학교 교육과정 107쪽 (전공 교육과정)</p>
+    </section>
+
+    <!-- 분야별 과목 : 과목명을 누르면 해당 과목 페이지로 이동 -->
+    <section id="subjects">
+      <h2>분야별 과목</h2>
+      <div class="subjects">
+        <div class="card green">
+          <h3>교과내용</h3>
+          <ul class="subject-list">
+            <li><a href="lec.html">윤리학개론</a></li>
+          </ul>
+        </div>
+
+        <div class="card blue">
+          <h3>교과교육</h3>
+          <p class="empty">과목 추가 예정</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ───────── footer : 사이트 주소 + 깃허브 저장소 주소 ───────── -->
+  <footer>
+    <b>사이트</b> : <a href="https://계정.github.io/저장소이름/" target="_blank">https://계정.github.io/저장소이름/</a><br>
+    <b>GitHub 저장소</b> : <a href="https://github.com/계정/저장소이름" target="_blank">https://github.com/계정/저장소이름</a><br>
+    &copy; 2026 이수호
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,479 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap');
+
+/* =========================================================
+   수업 노트 홈페이지 공통 스타일
+   색 : 초록(제목·교과내용·선택) + 파랑(교과교육·표)
+   ========================================================= */
+
+
+/* ───────── 1. 기본 ───────── */
+body {
+  margin: 0;
+  font-family: "Noto Sans KR", "맑은 고딕", sans-serif;
+  color: #263238;
+  background-color: #f4f6f5;
+}
+
+a {
+  color: #1565c0;
+  text-decoration: none;
+}
+
+h1, h2, h3 {
+  margin: 0;
+}
+
+
+/* ───────── 2. header : 사이트 이름 + 메뉴 ───────── */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 32px;
+  background-color: #1b5e20;
+}
+
+.logo {
+  color: white;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  color: #c8e6c9;
+  font-size: 15px;
+}
+
+/* 지금 보고 있는 페이지의 메뉴 */
+.menu a.on {
+  color: white;
+  border-bottom: 2px solid #81c784;
+  padding-bottom: 2px;
+}
+
+#darkBtn {
+  padding: 4px 12px;
+  font-family: inherit;
+  color: white;
+  background-color: transparent;
+  border: 1px solid #81c784;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+/* 햄버거 버튼 : 넓은 화면에서는 숨김 */
+#hamburger {
+  display: none;
+  padding: 2px 10px;
+  font-size: 22px;
+  color: white;
+  background-color: transparent;
+  border: 1px solid #81c784;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+/* ───────── 3. main : 본문 ───────── */
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 24px 8px;
+}
+
+/* 페이지 제목 */
+.page-title h1 {
+  font-size: 34px;
+  font-weight: 900;
+  color: #1b5e20;
+}
+
+.page-title p {
+  margin: 6px 0 0;
+  color: #78909c;
+}
+
+/* 과목 분류 꼬리표 */
+.chip {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  vertical-align: 8px;
+  color: #1b5e20;
+  background-color: #e8f5e9;
+  border-radius: 12px;
+}
+
+/* 섹션 제목 : 앞에 작은 점 */
+section {
+  margin-top: 32px;
+}
+
+section h2 {
+  margin-bottom: 12px;
+  font-size: 19px;
+  font-weight: 900;
+  color: #1b5e20;
+}
+
+section h2::before {
+  content: "● ";
+  font-size: 12px;
+  vertical-align: 3px;
+  color: #2e7d32;
+}
+
+section h2.blue {
+  color: #0d47a1;
+}
+
+section h2.blue::before {
+  color: #1565c0;
+}
+
+
+/* ───────── 4. 카드 : 흰 바탕 + 둥근 모서리 + 옅은 그림자 ───────── */
+.card {
+  background-color: white;
+  border: 1px solid #e3e8e5;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.card.green {
+  border-top: 4px solid #2e7d32;
+}
+
+.card.blue {
+  border-top: 4px solid #1565c0;
+}
+
+.card h3 {
+  padding: 14px 18px 6px;
+  font-size: 17px;
+  font-weight: 900;
+  color: #1b5e20;
+}
+
+.card.blue h3 {
+  color: #0d47a1;
+}
+
+
+/* ───────── 5. 홈 : 교육과정 사진 ───────── */
+.photo {
+  display: block;
+  width: calc(100% - 24px);
+  max-width: 760px;
+  margin: 12px auto;
+  border-radius: 10px;
+}
+
+
+/* ───────── 6. 홈 : 분야별 과목 ───────── */
+.subjects {
+  display: flex;
+  gap: 16px;
+}
+
+.subjects .card {
+  flex: 1;
+}
+
+.subject-list {
+  margin: 0;
+  padding: 0 12px 12px;
+  list-style: none;
+}
+
+.subject-list a {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  color: #37474f;
+  border-radius: 8px;
+}
+
+.subject-list a::after {
+  content: "›";
+  color: #b0bec5;
+}
+
+.subject-list a:hover {
+  color: #1b5e20;
+  background-color: #e8f5e9;
+}
+
+/* 아직 과목이 없는 칸 */
+.empty {
+  margin: 0;
+  padding: 10px 22px 22px;
+  font-size: 14px;
+  color: #b0bec5;
+}
+
+
+/* ───────── 7. 표 ───────── */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+th {
+  padding: 10px;
+  color: #0d47a1;
+  background-color: #e3f2fd;
+}
+
+/* 첫 번째 칸(주차)은 좁게 */
+th:first-child {
+  width: 120px;
+}
+
+td {
+  padding: 10px;
+  text-align: center;
+  border-top: 1px solid #eef1ef;
+  color: #455a64;
+}
+
+/* 수업내용 줄 : 누를 수 있다는 표시 */
+.lec-row {
+  cursor: pointer;
+}
+
+.lec-row:hover {
+  background-color: #f6faf6;
+}
+
+/* .selected가 붙으면 그 줄만 초록색 */
+.lec-row.selected td {
+  font-weight: 700;
+  color: #1b5e20;
+  background-color: #e8f5e9;
+}
+
+/* 강의계획서 : 소제목 */
+h3.sub {
+  margin: 22px 0 10px;
+  font-size: 16px;
+  color: #0d47a1;
+}
+
+/* 강의계획서 : 강좌 개요 (dl) */
+.info dl {
+  margin: 0;
+  padding: 8px 22px 14px;
+}
+
+.info dt {
+  margin-top: 12px;
+  font-weight: 700;
+  color: #1b5e20;
+}
+
+.info dd {
+  margin: 4px 0 0;
+  line-height: 1.7;
+}
+
+/* 주차별 표 : 수업 내용은 왼쪽 정렬 + 목록 */
+td.left {
+  text-align: left;
+}
+
+td.left ul {
+  margin: 0;
+  padding-left: 18px;
+  line-height: 1.7;
+}
+
+/* 수업내용 표 : 날짜 */
+.date {
+  font-size: 13px;
+  color: #90a4ae;
+}
+
+/* 시험·교외 교육 주차 */
+tr.exam td {
+  font-weight: 700;
+  color: #0d47a1;
+  background-color: #f1f7fd;
+}
+
+.tip {
+  margin: 8px 2px 0;
+  font-size: 13px;
+  color: #78909c;
+}
+
+
+/* ───────── 8. footer ───────── */
+footer {
+  margin-top: 48px;
+  padding: 20px 32px;
+  font-size: 14px;
+  line-height: 1.8;
+  text-align: center;
+  color: #78909c;
+  background-color: #fafbfa;
+  border-top: 1px solid #e3e8e5;
+}
+
+footer b {
+  color: #455a64;
+}
+
+
+/* ───────── 9. 다크모드 : body에 .dark가 붙으면 ───────── */
+body.dark {
+  color: #e0e0e0;
+  background-color: #1e2321;
+}
+
+.dark header {
+  background-color: #141816;
+}
+
+.dark .page-title h1,
+.dark section h2,
+.dark .card h3 {
+  color: #a5d6a7;
+}
+
+.dark section h2.blue,
+.dark .card.blue h3 {
+  color: #90caf9;
+}
+
+.dark a {
+  color: #90caf9;
+}
+
+/* 상단 바의 글자는 원래 색 유지 */
+.dark .logo,
+.dark .menu a.on {
+  color: white;
+}
+
+.dark .menu a {
+  color: #c8e6c9;
+}
+
+.dark .card {
+  background-color: #262c29;
+  border-color: #333b37;
+}
+
+.dark .card.green {
+  border-top-color: #66bb6a;
+}
+
+.dark .card.blue {
+  border-top-color: #64b5f6;
+}
+
+.dark .subject-list a {
+  color: #cfd8dc;
+}
+
+.dark .subject-list a:hover {
+  background-color: #2e3d31;
+}
+
+.dark th {
+  color: #bbdefb;
+  background-color: #23364a;
+}
+
+.dark td {
+  color: #cfd8dc;
+  border-top-color: #333b37;
+}
+
+.dark h3.sub {
+  color: #90caf9;
+}
+
+.dark .info dt {
+  color: #a5d6a7;
+}
+
+.dark tr.exam td {
+  color: #bbdefb;
+  background-color: #23303d;
+}
+
+.dark .lec-row:hover {
+  background-color: #2b322e;
+}
+
+.dark .lec-row.selected td {
+  color: #c8e6c9;
+  background-color: #2e3d31;
+}
+
+.dark footer {
+  background-color: #1a1e1c;
+  border-top-color: #333b37;
+}
+
+.dark footer b {
+  color: #cfd8dc;
+}
+
+
+/* ───────── 10. 햄버거 메뉴 : 창 너비 700px 이하 ───────── */
+@media (max-width: 700px) {
+  header {
+    flex-wrap: wrap;
+    padding: 12px 18px;
+  }
+
+  #hamburger {
+    display: block;
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  .menu {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 14px 4px 6px;
+  }
+
+  /* .open이 붙으면 메뉴가 보임 */
+  .menu.open {
+    display: flex;
+  }
+
+  main {
+    padding: 24px 16px 8px;
+  }
+
+  .page-title h1 {
+    font-size: 26px;
+  }
+
+  /* 과목 카드 두 개를 세로로 쌓기 */
+  .subjects {
+    flex-direction: column;
+  }
+}
